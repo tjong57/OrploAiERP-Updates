@@ -1,30 +1,27 @@
-# Orplo AI ERP · Windows x64 更新中心
+# Orplo AI ERP · Linux 更新中心
 
-[查看最新发布](https://github.com/tjong57/OrploAiERP-Updates/releases/latest) · [查看历史版本与发布说明](https://github.com/tjong57/OrploAiERP-Updates/releases)
+本仓库后续仅发布 Orplo AI ERP 的 Linux 版本，停止更新 Windows x64。
 
-适用于 Windows 64 位的 Orplo AI ERP。请先核对产品名称和系统平台，请勿跨产品安装。
+[查看发布与升级说明](https://github.com/tjong57/OrploAiERP-Updates/releases) · [返回 ORPLO 产品目录](https://github.com/tjong57/tjong57)
 
-## 下载哪个文件？
+## 选择安装包
 
-打开版本页，在 **Assets** 中按文件后缀选择。
+在 Releases 中选择标题含 Linux 的版本，从 Assets 下载同一版本的 `-linux.tar.gz` 安装包和对应的 `.sha256` 文件。安装包包含 x64 和 ARM64 启动器。如果列表中只有 Windows 版本，请等待 Linux 发布。请勿安装 Windows ZIP 或 GitHub 自动生成的 Source code。
 
-| 文件后缀 | 用途 |
-| --- | --- |
-| `.zip` | Windows 更新包 |
-| `.json` | 更新清单 |
-| `.sig` | 数字签名 |
-| `.zip.sha256` | 更新包的 SHA-256 校验值 |
+## 全新安装
 
-请使用同一版本的更新包和校验文件。GitHub 自动生成的 **Source code** 压缩包不包含应用更新。
+在空目录中放入一个版本的安装包和校验文件。以普通用户执行以下命令。
 
-## 安装前检查
+```sh
+sha256sum -c *-linux.tar.gz.sha256 &&
+mkdir OrploAiERP &&
+tar -xzf *-linux.tar.gz -C OrploAiERP &&
+cd OrploAiERP &&
+sh start.sh
+```
 
-1. 阅读版本说明，核对适用平台与升级条件，先备份业务数据。
-2. 在下载目录运行下方命令，将文件名换成实际包名。
-3. 将输出的 SHA-256 与同版本校验文件逐位比对。如果不一致，请停止安装。
+首次启动若缺少 Node.js 24 或依赖，需要联网。浏览器打开终端显示的地址。
 
-~~~powershell
-Get-FileHash -Algorithm SHA256 .\package.zip
-~~~
+## 升级已有安装
 
-[返回 ORPLO 产品目录](https://github.com/tjong57/tjong57) · [查看 ORPLO ERP Linux 更新](https://github.com/tjong57/OrploERP-Updates)
+先阅读对应版本的数据库迁移说明。停止服务，完整备份 `data/` 和 `.orplo-data-initialized`，保留旧程序。在独立目录验证新包。仅对已有的 `app/` 与 `data/` 同级安装布局替换 `app/`，保留数据与根启动脚本。源码部署和自定义服务需先核对实际数据路径。若已有站点提示首次创建管理员，请停止启动并检查数据位置。
