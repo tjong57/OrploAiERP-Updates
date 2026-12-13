@@ -2,11 +2,11 @@
 
 本仓库后续仅发布 Orplo AI ERP 的 Linux 版本，停止更新 Windows x64。
 
-[查看发布与升级说明](https://github.com/tjong57/OrploAiERP-Updates/releases) · [返回 ORPLO 产品目录](https://github.com/tjong57/tjong57)
+[下载最新 Linux 版](https://github.com/tjong57/OrploAiERP-Updates/releases/latest) · [返回 ORPLO 产品目录](https://github.com/tjong57/tjong57)
 
 ## 选择安装包
 
-在 Releases 中选择标题含 Linux 的版本，从 Assets 下载同一版本的 `-linux.tar.gz` 安装包和对应的 `.sha256` 文件。安装包包含 x64 和 ARM64 启动器。如果列表中只有 Windows 版本，请等待 Linux 发布。请勿安装 Windows ZIP 或 GitHub 自动生成的 Source code。
+在 Releases 中选择标题含 Linux 的版本，从 Assets 下载同一版本的 `-linux.tar.gz` 安装包和对应的 `.sha256` 文件。安装包包含 x64 和 ARM64 启动器。请勿安装 Windows ZIP 或 GitHub 自动生成的 Source code。
 
 ## 全新安装
 
