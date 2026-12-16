@@ -1,4 +1,4 @@
-# Orplo AI ERP · Linux x64 / ARM64 在线更新
+# Orplo ERP AI lite · Linux x64 / ARM64 在线更新
 
 [查看最新版本和发布说明](https://github.com/tjong57/OrploAiERP-Updates/releases/latest)
 
